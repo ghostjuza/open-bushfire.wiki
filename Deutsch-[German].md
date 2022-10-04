@@ -1,4 +1,4 @@
-# [2022-10-04] macOS Systemintegritätsschutz
+# macOS Systemintegritätsschutz
 
 Apple hat neue Sicherheitsrichtlinien für Apps seit dem Betriebssystem [macOS Mojave](https://www.apple.com/de/macos/mojave/) eingeführt, die dazu führen, dass diese nicht mehr auf Daten im Library Ordner des Benutzers zugreifen dürfen.
  
@@ -28,7 +28,7 @@ Wird der Systemintegritätsschutz aktiviert (`enable`) muss Bushfire zur App-Lis
 
 Wenn du den Systemintegritätsschutz deaktivierst (`disable`), benötigst du keinen Festplattenvollzugriff!
 
-# [2022-10-04] Safari mit Deiner iCloud verbunden ?
+# Safari mit Deiner iCloud verbunden ?
 
 Wenn der Safari Browser mit Deiner iCloud verbunden ist, können keine Safari Daten von Bushfire gelöscht werden.
  
