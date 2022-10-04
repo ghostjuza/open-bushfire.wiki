@@ -44,6 +44,8 @@ Als Status sollte `enabled` oder `disabled` angezeigt werden. Wenn der Status `u
 * tippe `csrutil enable` oder `csrutil disable` 
 * Mac neu starten
 
+### Festplattenvollzugriff
+
 Ist oder wird der Systemintegritätsschutz aktiviert (`enable`) muss Bushfire zur App-Liste für den Festplattenvollzugriff hinzugefügt werden. [siehe Video Festplattenvollzugriff](https://github.com/ghostjuza/open-bushfire/wiki/Deutsch-%5BGerman%5D#video-festplattenvollzugriff)
 
 * bis macOS 10.14 (Mojave):  
