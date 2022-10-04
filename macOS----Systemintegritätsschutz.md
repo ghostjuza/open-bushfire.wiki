@@ -6,4 +6,28 @@ Um auf diese Daten dennoch zugreifen zu können, muss die App explizit für den 
 
 Wer jedoch den [Systemintegritätsschutz](https://support.apple.com/de-de/HT204899) bereits deaktiviert hat, benötigt die im Video gezeigte Einstellung nicht!
 
+Video ansehen 
 [![Watch the video](https://img.youtube.com/vi/fuvpc645mXU/hqdefault.jpg)](https://youtu.be/fuvpc645mXU)
+
+Status Systemintegritätsschutz feststellen  
+
+* öffne Terminal.app  
+* tippe `csrutil status`  
+
+Als Status sollte `enabled` oder `disabled` angezeigt werden. Wenn der Status `unknown` ist, sollte der Status eindeutig festgelegt werden wie folgt:
+
+* starten deinen Mac im Recovery-Modus
+* öffne Terminal
+* tippe `csrutil enable` oder `csrutil disable` 
+* Mac neustarten
+
+Wird der Systemintegritätsschutz aktiviert (enable) muss Bushfire zur App-Liste für den Festplattenvollzugriff hinzugefügt werden.
+
+* Systemeinstellungen > Sicherheit & Datenschutz > Datenschutz > Festplattenvollzugriff
+* Bushfire.app hinzufügen
+
+Wenn du den Systemintegritätsschutz deaktivierst (disable), benötigst du keinen Festplattenvollzugriff!
+
+
+
+
