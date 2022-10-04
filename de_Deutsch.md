@@ -46,7 +46,7 @@ Als Status sollte `enabled` oder `disabled` angezeigt werden. Wenn der Status `u
 
 ### Festplattenvollzugriff
 
-Ist oder wird der Systemintegritätsschutz aktiviert (`enable`) muss Bushfire zur App-Liste für den Festplattenvollzugriff hinzugefügt werden. [siehe Video Festplattenvollzugriff](https://github.com/ghostjuza/open-bushfire/wiki/Deutsch-%5BGerman%5D#video-festplattenvollzugriff)
+Ist oder wird der Systemintegritätsschutz aktiviert (`enable`) muss Bushfire zur App-Liste für den Festplattenvollzugriff hinzugefügt werden. [siehe Video Festplattenvollzugriff](https://github.com/ghostjuza/open-bushfire/wiki/de_Deutsch#video-festplattenvollzugriff-mojave)
 
 * bis macOS 10.14 (Mojave):  
   `Systemeinstellungen` > `Sicherheit` > `Datenschutz` > `Vollzugriff auf Festplatte`
