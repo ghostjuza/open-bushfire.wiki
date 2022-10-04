@@ -28,4 +28,14 @@ Wird der Systemintegritätsschutz aktiviert (`enable`) muss Bushfire zur App-Lis
 
 Wenn du den Systemintegritätsschutz deaktivierst (`disable`), benötigst du keinen Festplattenvollzugriff!
 
+# Safari mit Deiner iCloud verbunden ?
 
+Wenn der Safari Browser mit Deiner iCloud verbunden ist, können keine Safari Daten von Bushfire gelöscht werden.
+ 
+Du musst die iCloud-Synchronisierung deaktivieren!
+
+![](https://image.jimcdn.com/app/cms/image/transf/none/path/s39f9c06364fe6749/image/i5c4bbcb0570b43b2/version/1579949443/deaktiviere-die-safari-icloud-synchronisierung-systemeinstellungen-icloud.png)
+
+iCloud Synchronisierung deaktivieren:
+* `Systemeinstellungen` > `iCloud`
+* deaktiviere `Safari`
