@@ -9,12 +9,12 @@ Um auf diese Daten dennoch zugreifen zu können, muss die App explizit für den 
 
 **Wer jedoch den [Systemintegritätsschutz](https://support.apple.com/de-de/HT204899) bereits `deaktiviert` hat, benötigt die im Video gezeigte Einstellung nicht!**
 
-## Status Systemintegritätsschutz feststellen:  
+## Status Systemintegritätsschutz feststellen
 
 * öffne `Terminal.app`  
 * tippe `csrutil status`  
 
-## Status Systemintegritätsschutz festlegen:  
+## Status Systemintegritätsschutz festlegen
 
 Als Status sollte `enabled` oder `disabled` angezeigt werden. Wenn der Status `unknown` ist, sollte der Status eindeutig festgelegt werden.
 
