@@ -6,6 +6,4 @@ Um auf diese Daten dennoch zugreifen zu können, muss die App explizit für den 
 
 Wer jedoch den [Systemintegritätsschutz](https://support.apple.com/de-de/HT204899) bereits deaktiviert hat, benötigt die im Video gezeigte Einstellung nicht!
 
-
-
 [![Watch the video](https://img.youtube.com/vi/fuvpc645mXU/hqdefault.jpg)](https://youtu.be/fuvpc645mXU)
