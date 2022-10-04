@@ -1,18 +1,18 @@
-# macOS verhindert Öffen von Bushfire
+# macOS verhindert Öffnen von Bushfire
 
-Folgende Meldung erschein im Finder
+Folgende Meldung erscheint im Finder:  
 
 <img width="334" alt="Bildschirmfoto 2022-07-17 um 15 37 04" src="https://user-images.githubusercontent.com/1547159/193921024-1fbfe008-b836-4b3f-a8fa-34be4c686fd9.png">  
-
+  
 Zunächst auf den Button `Im Finder zeigen` klicken.  
 Dann mit der `Rechten Maustaste` auf die App klicken:  
 
-<img width="344" alt="Bildschirmfoto 2022-07-17 um 15 37 20" src="https://user-images.githubusercontent.com/1547159/193921266-b2fa3e81-38ce-48d4-8d29-ae108b61c593.png">
+<img width="344" alt="Bildschirmfoto 2022-07-17 um 15 37 20" src="https://user-images.githubusercontent.com/1547159/193921266-b2fa3e81-38ce-48d4-8d29-ae108b61c593.png">  
 
 Hier dann auf `Öffnen` klicken.  
 Beim nächsten Dialogfenster ebenso wieder auf `Öffnen` klicken.  
 
-Der Vorgang muss nur einmal gemacht werden, dann startet die App immer ganz normal.
+Der Vorgang muss nur einmal gemacht werden, dann startet die App immer ganz normal.  
 
 
 # macOS Systemintegritätsschutz
