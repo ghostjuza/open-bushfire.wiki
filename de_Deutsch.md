@@ -1,7 +1,7 @@
 # macOS verhindert Öffnen von Bushfire
 `2022-10-04`
 
-Der Vorgang muss nur einmal gemacht werden, dann startet die App immer ganz normal.  
+Der Vorgang muss nur einmalig erledigt werden, dann startet die App immer ganz normal.  
 
 ### Meldung im Finder
 
