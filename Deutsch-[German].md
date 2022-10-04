@@ -16,14 +16,14 @@ Um auf diese Daten dennoch zugreifen zu können, muss die App explizit für den 
 
 ## Status Systemintegritätsschutz festlegen
 
-Als Status sollte `enabled` oder `disabled` angezeigt werden. Wenn der Status `unknown` ist, sollte der Status eindeutig festgelegt werden. [siehe Video Festplattenvollzugriff](https://github.com/ghostjuza/open-bushfire/wiki/Deutsch-%5BGerman%5D#video-festplattenvollzugriff)
+Als Status sollte `enabled` oder `disabled` angezeigt werden. Wenn der Status `unknown` ist, sollte der Status eindeutig festgelegt werden.  
 
 * starte deinen Mac im `Recovery-Modus`
 * öffne `Terminal`
 * tippe `csrutil enable` oder `csrutil disable` 
 * Mac neu starten
 
-Ist oder wird der Systemintegritätsschutz aktiviert (`enable`) muss Bushfire zur App-Liste für den Festplattenvollzugriff hinzugefügt werden.
+Ist oder wird der Systemintegritätsschutz aktiviert (`enable`) muss Bushfire zur App-Liste für den Festplattenvollzugriff hinzugefügt werden. [siehe Video Festplattenvollzugriff](https://github.com/ghostjuza/open-bushfire/wiki/Deutsch-%5BGerman%5D#video-festplattenvollzugriff)
 
 * `Systemeinstellungen` > `Sicherheit & Datenschutz` > `Datenschutz` > `Festplattenvollzugriff`
 * `Bushfire.app` hinzufügen
