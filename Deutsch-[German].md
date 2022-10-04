@@ -28,7 +28,7 @@ Ist oder wird der Systemintegritätsschutz aktiviert (`enable`) muss Bushfire zu
 * `Systemeinstellungen` > `Sicherheit & Datenschutz` > `Datenschutz` > `Festplattenvollzugriff`
 * `Bushfire.app` hinzufügen
 
-Wenn du den Systemintegritätsschutz deaktivierst (`disable`), benötigst du keinen Festplattenvollzugriff!
+Wenn du den Systemintegritätsschutz deaktivierst (`disable`), benötigst du **\_keinen\_** Festplattenvollzugriff!
 
 
 # Safari mit Deiner iCloud verbunden ?
