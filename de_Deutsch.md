@@ -25,17 +25,17 @@ Apple hat neue Sicherheitsrichtlinien für Apps seit dem Betriebssystem `macOS M
  
 Um auf diese Daten dennoch zugreifen zu können, muss die App explizit für den Zugriff autorisiert werden. Wie das funktioniert, zeigt dir folgendes Video.
 
-## Video Festplattenvollzugriff (Mojave)
+### Video Festplattenvollzugriff (Mojave)
 [![Watch the video](https://img.youtube.com/vi/fuvpc645mXU/hqdefault.jpg)](https://youtu.be/fuvpc645mXU)
 
 **Wer jedoch den [Systemintegritätsschutz](https://support.apple.com/de-de/HT204899) bereits `deaktiviert` hat, benötigt die im Video gezeigte Einstellung nicht!**
 
-## Status Systemintegritätsschutz feststellen
+### Status Systemintegritätsschutz feststellen
 
 * öffne `Terminal.app`  
 * tippe `csrutil status`  
 
-## Status Systemintegritätsschutz festlegen
+### Status Systemintegritätsschutz festlegen
 
 Als Status sollte `enabled` oder `disabled` angezeigt werden. Wenn der Status `unknown` ist, sollte der Status eindeutig festgelegt werden.  
 
@@ -67,5 +67,6 @@ Du musst die iCloud-Synchronisierung deaktivieren!
 ![](https://image.jimcdn.com/app/cms/image/transf/none/path/s39f9c06364fe6749/image/i5c4bbcb0570b43b2/version/1579949443/deaktiviere-die-safari-icloud-synchronisierung-systemeinstellungen-icloud.png)
 
 iCloud Synchronisierung deaktivieren:
+
 * `Systemeinstellungen` > `iCloud`
 * deaktiviere `Safari`
