@@ -10,7 +10,7 @@ Der Vorgang muss nur einmal gemacht werden, dann startet die App immer ganz norm
 * Zunächst auf den Button `Im Finder zeigen` klicken.  
 * Dann mit der `Rechten Maustaste` auf die App klicken.  
 
-### Im App-Kontextmenü
+### App-Kontextmenü
 
 <img width="344" alt="Bildschirmfoto 2022-07-17 um 15 37 20" src="https://user-images.githubusercontent.com/1547159/193921266-b2fa3e81-38ce-48d4-8d29-ae108b61c593.png">  
 
