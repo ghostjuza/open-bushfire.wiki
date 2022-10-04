@@ -1,5 +1,5 @@
 # macOS verhindert Öffnen von Bushfire
-###### 2022-10-04
+####### 2022-10-04
 
 Folgende Meldung erscheint im Finder:  
 
