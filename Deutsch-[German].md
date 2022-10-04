@@ -27,9 +27,9 @@ Ist oder wird der Systemintegritätsschutz aktiviert (`enable`) muss Bushfire zu
 
 * bis macOS 10.14 (Mojave):  
   `Systemeinstellungen` > `Sicherheit` > `Datenschutz` > `Vollzugriff auf Festplatte`
-* macOS 10.15 (Catalina):  
+* ab macOS 10.15 (Catalina):  
   `Systemeinstellungen` > `Sicherheit` > `Datenschutz` > `Festplattenvollzugriff`
-* macOS 12.6 (Monterey):  
+* ab macOS 12 (Monterey):  
   `Systemeinstellungen` > `Sicherheit & Datenschutz` > `Datenschutz` > `Festplattenvollzugriff`
 * `Bushfire.app` hinzufügen
 
