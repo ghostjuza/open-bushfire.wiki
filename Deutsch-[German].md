@@ -16,7 +16,7 @@ Um auf diese Daten dennoch zugreifen zu können, muss die App explizit für den 
 
 ## Status Systemintegritätsschutz festlegen
 
-Als Status sollte `enabled` oder `disabled` angezeigt werden. Wenn der Status `unknown` ist, sollte der Status eindeutig festgelegt werden.
+Als Status sollte `enabled` oder `disabled` angezeigt werden. Wenn der Status `unknown` ist, sollte der Status eindeutig festgelegt werden. (siehe Video: Video Festplattenvollzugriff)
 
 * starte deinen Mac im `Recovery-Modus`
 * öffne `Terminal`
