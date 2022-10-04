@@ -1,5 +1,5 @@
 # macOS verhindert Öffnen von Bushfire
-[2022-10-04]
+`2022-10-04`
 
 Folgende Meldung erscheint im Finder:  
 
@@ -17,7 +17,7 @@ Der Vorgang muss nur einmal gemacht werden, dann startet die App immer ganz norm
 
 
 # macOS Systemintegritätsschutz
-[2022-10-04]
+`2022-10-04`
 
 Apple hat neue Sicherheitsrichtlinien für Apps seit dem Betriebssystem `macOS Mojave` eingeführt, die dazu führen, dass diese nicht mehr auf Daten im Library Ordner des Benutzers zugreifen dürfen.
  
@@ -56,7 +56,7 @@ Wenn du den Systemintegritätsschutz deaktivierst (`disable`), benötigst du **\
 
 
 # Safari mit Deiner iCloud verbunden ?
-[2022-10-04]
+`2022-10-04`
 
 Wenn der Safari Browser mit Deiner iCloud verbunden ist, können keine Safari Daten von Bushfire gelöscht werden.
  
