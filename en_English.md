@@ -75,6 +75,6 @@ You need to deactivate iCloud sync!
 Disable iCloud sync:
 
 * `System Preferences` > `iCloud`
-* from macOS 11 (Big Sur)
+* from macOS 11 (Big Sur)  
   `System Preferences` > `Apple-ID` > `iCloud`  
 * disable `Safari`
