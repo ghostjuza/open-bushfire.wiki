@@ -47,7 +47,7 @@ The status should show `enabled` or `disabled`. If the status `unknown` is displ
 
 ### Full Disk Access
 
-If System Integrity Protection is or will be (`enabled`), Bushfire must be added to the Full Disk Access app list. [see video Full Disk Access](https://github.com/ghostjuza/open-bushfire/wiki/en_English#video-full-disk-access-mojave)
+If System Integrity Protection is or will be `enabled`, Bushfire must be added to the Full Disk Access app list. [see video Full Disk Access](https://github.com/ghostjuza/open-bushfire/wiki/en_English#video-full-disk-access-mojave)
 
 * bis macOS 10.14 (Mojave):  
   `Systemeinstellungen` > `Sicherheit` > `Datenschutz` > `Vollzugriff auf Festplatte`
@@ -57,5 +57,5 @@ If System Integrity Protection is or will be (`enabled`), Bushfire must be added
   `Systemeinstellungen` > `Sicherheit & Datenschutz` > `Datenschutz` > `Festplattenvollzugriff`
 * `Bushfire.app` hinzufügen
 
-If you (`disable`) the System Integrity Protection, you **\_don't need\_** Full Disk Access!
+If you `disable` the System Integrity Protection, you **\_don't need\_** Full Disk Access!
 
