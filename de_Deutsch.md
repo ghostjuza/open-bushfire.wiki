@@ -73,7 +73,9 @@ Du musst die iCloud-Synchronisierung deaktivieren!
 
 iCloud Synchronisierung deaktivieren:
 
-* `Systemeinstellungen` > `iCloud`
-* ab macOS 10.15 (Cataline)  
+* `Systemeinstellungen` > `iCloud`  
+* ab macOS 10.15 (Catalina)  
+  `Systemeinstellungen` > `Apple-Account` > `iCloud`  
+* ab macOS 11 (Big Sur)  
   `Systemeinstellungen` > `Apple-ID` > `iCloud`  
 * deaktiviere `Safari`
