@@ -67,7 +67,7 @@ If the Safari browser is connected to your iCloud, no Safari Data can be deleted
 
 You need to deactivate iCloud sync!
 
-![](https://image.jimcdn.com/app/cms/image/transf/none/path/s39f9c06364fe6749/image/i5c4bbcb0570b43b2/version/1579949443/deaktiviere-die-safari-icloud-synchronisierung-systemeinstellungen-icloud.png)
+![](https://image.jimcdn.com/app/cms/image/transf/none/path/s39f9c06364fe6749/image/i8893480741043edd/version/1579949422/deactivate-syncing-safari-data-to-icloud-system-preferences-icloud.png)
 
 Disable iCloud sync:
 
