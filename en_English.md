@@ -5,7 +5,7 @@ The process only has to bedone once, then the app always starts normally.
 
 ### Finder message
 
-* Click `Show in Finder`.  
+* Click `Show in Finder` or `OK`.  
 
 <img width="344" alt="FinderMessage" src="https://user-images.githubusercontent.com/1547159/194080979-47cb14c1-b975-4764-b589-c41331e9a476.png">
 
