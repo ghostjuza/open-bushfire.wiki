@@ -59,3 +59,19 @@ If System Integrity Protection is or will be `enabled`, Bushfire must be added t
 
 If you `disable` the System Integrity Protection, you **\_don't need\_** Full Disk Access!
 
+
+# Safari is connected to your iCloud ?
+`2022-10-04`
+
+If the Safari browser is connected to your iCloud, no Safari Data can be deleted from Bushfire.  
+
+You need to deactivate iCloud sync!
+
+![](https://image.jimcdn.com/app/cms/image/transf/none/path/s39f9c06364fe6749/image/i5c4bbcb0570b43b2/version/1579949443/deaktiviere-die-safari-icloud-synchronisierung-systemeinstellungen-icloud.png)
+
+Disable iCloud sync:
+
+* `Systemeinstellungen` > `iCloud`
+* ab macOS 12 (Monterey):  
+  `Systemeinstellungen` > `Apple-ID` > `iCloud`  
+* deaktiviere `Safari`
