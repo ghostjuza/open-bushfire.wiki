@@ -7,4 +7,4 @@ Welcome to the open-bushfire wiki!
 
 # Download
 
-* [last Release](https://github.com/ghostjuza/open-bushfire/releases)
+* [Latest Release](https://github.com/ghostjuza/open-bushfire/releases)
