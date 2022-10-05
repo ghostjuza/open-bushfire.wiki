@@ -15,7 +15,7 @@ The process only has to bedone once, then the app always starts normally.
 <img width="344" alt="Bildschirmfoto 2022-07-17 um 15 37 20" src="https://user-images.githubusercontent.com/1547159/193921266-b2fa3e81-38ce-48d4-8d29-ae108b61c593.png">  
 
 * Then click `Open` here.  
-* Click `Open` on the next dialog box.  
+* Click also `Open` on the next dialog box.  
 
 
 # macOS System Integrity Protection
