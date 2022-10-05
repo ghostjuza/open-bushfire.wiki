@@ -47,7 +47,7 @@ The status should show `enabled` or `disabled`. If the status `unknown` is displ
 
 * start your Mac in `Recovery-Modus`
 * open `Terminal`
-* type `csrutil enable` oder `csrutil disable` 
+* type `csrutil enable` or `csrutil disable` 
 * Reboot Mac
 
 ### Full Disk Access
