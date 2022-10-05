@@ -29,7 +29,7 @@ In order to still be able to access this data, the app must be explicitly author
 
 [![Watch the video](https://img.youtube.com/vi/4PbOT6VwOu0/hqdefault.jpg)](https://youtu.be/4PbOT6VwOu0)
 
-**However, if you already have [System Integrity Protection](https://support.apple.com/de-de/HT204899) deactivated, you don't need the setting shown in the video!**
+**However, if you already have [System Integrity Protection](https://support.apple.com/en-us/HT204899) deactivated, you don't need the setting shown in the video!**
 
 ### Determine status of System Integrity Protection
 
