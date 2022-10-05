@@ -1,4 +1,4 @@
-# macOS prevents Bushfire from opening
+# macOS prevents Bushfire from opening ?
 `2022-10-04`
 
 The process only has to bedone once, then the app always starts normally.  
