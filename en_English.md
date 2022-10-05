@@ -16,7 +16,7 @@ The process only has to bedone once, then the app always starts normally.
 
 <img width="344" alt="AppContextMenu" src="https://user-images.githubusercontent.com/1547159/194081130-9e33f64d-0983-40de-8bb1-8e89e098994f.png">
 
-### Confirm open Bushfire
+### Confirm to launch Bushfire
 
 * Click also `Open` on the next dialog box.  
 
