@@ -54,13 +54,11 @@ The status should show `enabled` or `disabled`. If the status `unknown` is displ
 
 If System Integrity Protection is or will be `enabled`, Bushfire must be added to the Full Disk Access app list. [see video Full Disk Access](https://github.com/ghostjuza/open-bushfire/wiki/en_English#video-full-disk-access-mojave)
 
-* bis macOS 10.14 (Mojave):  
-  `Systemeinstellungen` > `Sicherheit` > `Datenschutz` > `Vollzugriff auf Festplatte`
-* ab macOS 10.15 (Catalina):  
-  `Systemeinstellungen` > `Sicherheit` > `Datenschutz` > `Festplattenvollzugriff`
-* ab macOS 12 (Monterey):  
-  `Systemeinstellungen` > `Sicherheit & Datenschutz` > `Datenschutz` > `Festplattenvollzugriff`
-* `Bushfire.app` hinzufügen
+* from macOS 10.14 (Mojave):  
+  `System Preferences` > `Security` > `Privacy` > `Full Disk Access`
+* from macOS 12 (Monterey):  
+  `System Preferences` > `Security & Privacy` > `Privacy` > `Full Disk Access`
+* add `Bushfire.app`
 
 If you `disable` the System Integrity Protection, you **\_don't need\_** Full Disk Access!
 
@@ -76,7 +74,7 @@ You need to deactivate iCloud sync!
 
 Disable iCloud sync:
 
-* `Systemeinstellungen` > `iCloud`
-* ab macOS 12 (Monterey):  
-  `Systemeinstellungen` > `Apple-ID` > `iCloud`  
-* deaktiviere `Safari`
+* `System Preferences` > `iCloud`
+* from macOS 12 (Monterey):  
+  `System Preferences` > `Apple-ID` > `iCloud`  
+* disable `Safari`
