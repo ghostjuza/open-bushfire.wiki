@@ -5,7 +5,7 @@ Der Vorgang muss nur einmalig erledigt werden, dann startet die App immer ganz n
 
 ### Meldung im Finder
 
-* Auf den Button `Im Finder zeigen` klicken.  
+* Auf Button `Im Finder zeigen` oder `OK` klicken.  
 
 <img width="344" alt="MeldungImFinder" src="https://user-images.githubusercontent.com/1547159/193921024-1fbfe008-b836-4b3f-a8fa-34be4c686fd9.png">  
   
