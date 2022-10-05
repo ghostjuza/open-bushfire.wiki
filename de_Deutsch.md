@@ -21,7 +21,7 @@ Der Vorgang muss nur einmalig erledigt werden, dann startet die App immer ganz n
 * Beim nächsten Dialogfenster ebenso auf `Öffnen` klicken.  
 
 
-# macOS löscht keine Safari-Daten ?
+# Bushfire löscht keine Safari-Daten ?
 `2022-10-04`
 
 Apple hat neue Sicherheitsrichtlinien für Apps seit dem Betriebssystem `macOS Mojave` eingeführt, die dazu führen, dass diese nicht mehr auf Daten im Library Ordner des Benutzers zugreifen dürfen.
