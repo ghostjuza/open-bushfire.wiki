@@ -45,3 +45,17 @@ The status should show `enabled` or `disabled`. If the status `unknown` is displ
 * type `csrutil enable` oder `csrutil disable` 
 * Reboot Mac
 
+### Full Disk Access
+
+If System Integrity Protection is or will be (`enabled`), Bushfire must be added to the Full Disk Access app list. [see video Full Disk Access](https://github.com/ghostjuza/open-bushfire/wiki/en_English#video-full-disk-access-mojave)
+
+* bis macOS 10.14 (Mojave):  
+  `Systemeinstellungen` > `Sicherheit` > `Datenschutz` > `Vollzugriff auf Festplatte`
+* ab macOS 10.15 (Catalina):  
+  `Systemeinstellungen` > `Sicherheit` > `Datenschutz` > `Festplattenvollzugriff`
+* ab macOS 12 (Monterey):  
+  `Systemeinstellungen` > `Sicherheit & Datenschutz` > `Datenschutz` > `Festplattenvollzugriff`
+* `Bushfire.app` hinzufügen
+
+If you (`disable`) the System Integrity Protection, you **\_don't need\_** Full Disk Access!
+
