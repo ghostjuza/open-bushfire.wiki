@@ -5,14 +5,14 @@ The process only has to bedone once, then the app always starts normally.
 
 ### Finder message
 
-<img width="334" alt="Bildschirmfoto 2022-07-17 um 15 37 04" src="https://user-images.githubusercontent.com/1547159/193921024-1fbfe008-b836-4b3f-a8fa-34be4c686fd9.png">  
+<img width="344" alt="FinderMessage" src="https://user-images.githubusercontent.com/1547159/194080979-47cb14c1-b975-4764-b589-c41331e9a476.png">
   
 * Click `Show in Finder`.  
 * Then `Right Mouse` click on the app.  
 
 ### App context menu
 
-<img width="344" alt="Bildschirmfoto 2022-07-17 um 15 37 20" src="https://user-images.githubusercontent.com/1547159/193921266-b2fa3e81-38ce-48d4-8d29-ae108b61c593.png">  
+<img width="344" alt="AppContextMenu" src="https://user-images.githubusercontent.com/1547159/194081130-9e33f64d-0983-40de-8bb1-8e89e098994f.png">
 
 * Then click `Open` here.  
 * Click also `Open` on the next dialog box.  
