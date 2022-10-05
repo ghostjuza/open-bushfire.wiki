@@ -5,17 +5,22 @@ The process only has to bedone once, then the app always starts normally.
 
 ### Finder message
 
-<img width="344" alt="FinderMessage" src="https://user-images.githubusercontent.com/1547159/194080979-47cb14c1-b975-4764-b589-c41331e9a476.png">
-  
 * Click `Show in Finder`.  
-* Then `Right Mouse` click on the app.  
+
+<img width="344" alt="FinderMessage" src="https://user-images.githubusercontent.com/1547159/194080979-47cb14c1-b975-4764-b589-c41331e9a476.png">
 
 ### App context menu
 
+* Then `Right Mouse` click on the app.  
+* Then click `Open` here.  
+
 <img width="344" alt="AppContextMenu" src="https://user-images.githubusercontent.com/1547159/194081130-9e33f64d-0983-40de-8bb1-8e89e098994f.png">
 
-* Then click `Open` here.  
+### Confirm open Bushfire
+
 * Click also `Open` on the next dialog box.  
+
+<img width="344" alt="ConfirmOpen" src="https://user-images.githubusercontent.com/1547159/194082197-c6c05253-ee04-4aba-83ec-1199c0567cb5.png">
 
 
 # macOS System Integrity Protection
