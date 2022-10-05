@@ -16,7 +16,7 @@ Der Vorgang muss nur einmalig erledigt werden, dann startet die App immer ganz n
 
 <img width="344" alt="AppContextMenu" src="https://user-images.githubusercontent.com/1547159/193921266-b2fa3e81-38ce-48d4-8d29-ae108b61c593.png">  
 
-### Bushfire öffnen bestätigen
+### Bestätigen, um Bushfire zu starten
 
 * Beim nächsten Dialogfenster ebenso auf `Öffnen` klicken.  
 
