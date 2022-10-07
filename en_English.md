@@ -23,7 +23,7 @@ The process only has to bedone once, then the app always starts normally.
 <img width="344" alt="ConfirmOpen" src="https://user-images.githubusercontent.com/1547159/194082197-c6c05253-ee04-4aba-83ec-1199c0567cb5.png">
 
 
-# Bushfire doesn't delete any Safari data ?
+# Bushfire dosn't delete any Safari data ?
 `2022-10-04`
 
 Apple has introduced new security policies for apps since operating system `macOS Mojave`, which prevent them from accessing data in the user's library folder.
